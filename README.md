@@ -1,6 +1,10 @@
 # Nicolás Mayne-Nicholls
 
-I build AI products for workflows where people need to inspect the work and make the final call. I’m an MBA candidate at Harvard Business School, Class of 2027, with a background in product management, industrial engineering, and venture building.
+Hi, I’m Nico. I’m a product manager, and I’m curious about what we can build with AI. I like finding things that are broken or harder than they need to be and seeing if I can make them work better.
+
+I studied industrial engineering, helped build a vehicle-subscription business at COPEC, and worked in product at Kavak. I’m now doing my MBA at Harvard Business School (Class of 2027).
+
+I’m still learning how to build. I keep doing it because it’s fun and because there’s something satisfying about turning a question into a working product. This is a look at what I’ve been building and what I’m learning along the way.
 
 ## Selected projects
 
